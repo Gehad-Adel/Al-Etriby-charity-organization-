@@ -1,6 +1,11 @@
 # Al-Etriby-charity-organization-
-Facebook digital marketing strategy for a licensed nonprofit charity, "Al-Etriby", focusing on market research, audience targeting, and a paid advertising campaign.
-## Team members are Gehad adel Abulfotoh, Salma Ahmad
+Facebook digital marketing strategy for a nonprofit charity, "Al-Etriby", focusing on market research, audience targeting, and a paid advertising campaign.
+## Team members
+* Gehad Adel Abulfotoh
+* Salma Ahmad Sayed
+* Omar Emad Eldin Fathy
+* Rana Omar Elsayed
+* 
 ## Work Plan
 
 ### Phase 1: Market Research & Audience Definition
